@@ -52026,39 +52026,3 @@ adaptive-ml-engine/
 ├── postman/                 # API testing collection
 └── scripts/                 # Setup and run scripts
 🛠️ Prerequisites
-Before you begin, ensure you have the following installed:
-
-Python 3.9 or higher (with pip)
-
-Node.js 16.x or higher (with npm)
-
-Git
-
-A free Google Gemini API Key (Get it from Google AI Studio)
-
-🚀 Installation & Setup Guide
-1. Clone the Repository
-bash
-git clone https://github.com/vishakha2121/adaptive-ml-engine.git
-cd adaptive-ml-engine
-2. Backend Setup
-bash
-# Navigate to backend folder
-cd backend
-
-# Create a virtual environment
-python -m venv venv
-
-# Activate virtual environment
-# On Windows:
-venv\Scripts\activate
-# On Mac/Linux:
-# source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Setup environment variables
-# Create a .env file in the backend/ folder and add your API key
-echo "GEMINI_API_KEY=your_api_key_here" > .env
-
