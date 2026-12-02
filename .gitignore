@@ -52099,39 +52099,3 @@ GET	/history	Fetches a list of past experiments.
 🗄️ Database Schema
 The project uses SQLite for data persistence. The database contains three main tables:
 
-datasets:
-
-id (Primary Key)
-
-filename, filepath
-
-upload_time, rows, columns
-
-experiments:
-
-id (Primary Key)
-
-dataset_id (Foreign Key)
-
-target_column, problem_type
-
-status, created_at
-
-results:
-
-id (Primary Key)
-
-experiment_id (Foreign Key)
-
-best_algorithm, best_score
-
-metrics_json (Stores accuracy, f1, etc.)
-
-🖼️ Screenshots
-(Add screenshots of your UI here once completed)
-
-Landing Page: docs/screenshots/landing.png
-
-Data Profiling: docs/screenshots/profiling.png
-
-Results Dashboard: docs/screenshots/results.png
